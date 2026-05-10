@@ -48,8 +48,8 @@ extern	u_char	*pakbuf;	/* worst case, 2*inbuf */
 
 /* packing results */
 
-long		stdlen;		/* length for standard packing */
-short		crcval;		/* CRC check value */
+extern long		stdlen;		/* length for standard packing */
+extern short		crcval;		/* CRC check value */
 
 VOID
 pack(f, t, hdr)			/* pack file into an archive */

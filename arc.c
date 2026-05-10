@@ -102,7 +102,8 @@ char		*makefnam();	/* filename fixup routine */
 
 	/* Block I/O buffers */
 
-u_char		*pinbuf, *pakbuf, *outbuf, *outend;
+u_char		*pinbuf, *pakbuf;
+extern u_char *outbuf, *outend;
 
 static char   **lst;		/* files list */
 static int	lnum;		/* length of files list */

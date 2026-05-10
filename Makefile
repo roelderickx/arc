@@ -41,7 +41,7 @@ PROG =
 #SYSTEM = -DBSD=1
 SYSTEM = -DSYSV=1
 
-OPT = -O -Wall
+OPT = -O -Wall -std=gnu90
 # For MWC 3.0 on the Atari ST, use:
 #CFLAGS = -VCOMPAC -VPEEP
 CFLAGS = $(OPT) $(SYSTEM) -DVERSION=\"$(VERSION)\"
@@ -137,4 +137,4 @@ install: all
 	install -s -m 0755 -D marc $(DESTDIR)$(PREFIX)/bin/marc
 	install -m 0644 -D arc.1 $(DESTDIR)$(PREFIX)/share/man/man1/arc.1
 	install -m 0644 -D marc.1 $(DESTDIR)$(PREFIX)/share/man/man1/marc.1
-	 	
+
